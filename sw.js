@@ -1,6 +1,6 @@
 /* Offline: App-Seite (lm-v…, wird bei jedem Update erneuert) und Töne/Bilder/Schriften (lm-media, bleibt über Updates erhalten).
    Filme werden normal geladen. Prüfbericht 24.12.: kein HTML statt Ton/Bild, Audio mit echten 206-Antworten, Zeitlimit 3 s. */
-const C = "lm-v249";
+const C = "lm-v250";
 const MEDIA_C = "lm-media-v1";
 const CORE = ["./", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(C).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
