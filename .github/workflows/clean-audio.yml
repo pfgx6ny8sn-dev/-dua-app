@@ -21,7 +21,8 @@ jobs:
       films: ${{ steps.p.outputs.films }}
     steps:
       - id: p
-        run: echo "films=$(echo '${{ inputs.films }}' | python3 -c 'import sys,json; print(json.dumps([x.strip() for x in sys.stdin.read().split(",") if x.strip()]))')" >> "$GITHUB_OUTPUT"
+        env: { FILMS: "${{ inputs.films }}" }
+        run: echo "films=$(printf '%s' "$FILMS" | python3 -c 'import sys,json,re; print(json.dumps([x.strip() for x in sys.stdin.read().split(",") if re.fullmatch(r"[A-Za-z0-9_-]+", x.strip())]))')" >> "$GITHUB_OUTPUT"
 
   separate:
     needs: plan
