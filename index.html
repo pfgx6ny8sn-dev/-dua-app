@@ -6896,9 +6896,9 @@ body:has(#v-home.active) .tabbar .tab.home .hk{box-shadow:0 0 0 2px #D4AF5A,0 4p
 body:has(#v-home.active)::before{content:"";position:fixed;left:0;right:0;top:0;height:env(safe-area-inset-top,0px);background:rgba(19,27,46,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);z-index:60;pointer-events:none}
 ${r} > .wd-home{margin-bottom:8px!important}
 /* Arabisch: Kopf, Dua des Tages, Ausrichtung */
-html.lm-ar body #v-home #homeV > .lm-top .lm-word{display:flex!important;flex-direction:column-reverse!important;align-items:flex-start}
-html.lm-ar body #v-home #homeV > .lm-top .lm-word b{font-size:12px!important;opacity:.7;font-family:"LMLat",system-ui,sans-serif!important;font-weight:800}
-html.lm-ar body #v-home #homeV > .lm-top .lm-word small,html.lm-ar body #v-home #homeV > .lm-top .lm-word span{font-size:19px!important;color:#fff!important;font-weight:800!important;line-height:1.2}
+html.lm-ar body #v-home #homeV > .lm-top{direction:ltr!important}
+html.lm-ar body #v-home #homeV > .lm-top .lm-word{text-align:left!important}
+html.lm-ar body #v-home #homeV > .lm-top .lm-word b{font-family:"Baloo Bhaijaan 2","Baloo 2",ui-rounded,system-ui,sans-serif!important}
 html.lm-ar body #v-home #homeV .dday .ar{display:block!important;font-size:22px!important;line-height:1.9!important;color:#fff!important;margin:6px 0 2px!important}
 html.lm-ar body #v-home #homeV .dday > p:not(.ar):not(.src){display:none!important}
 html.lm-ar body #v-home #homeV .pt-card .pt-c > b,html.lm-ar body #v-home #homeV .pt-cd,html.lm-ar body #v-home #homeV .lm-gp{font-family:"LMLat",system-ui,sans-serif!important;font-variant-numeric:tabular-nums}
@@ -6907,8 +6907,6 @@ html.lm-ar body #v-home #homeV > h2.sh .lm-sub{font-family:inherit}
 html.lm-ar body #v-home #homeV :is(.sh-all,.lm-gx,.dx) svg,html.lm-ar body #v-home #homeV .sh-all::after{transform:scaleX(-1)!important}
 html.lm-ar body #v-home #homeV .pt-card .pt-c .pt-arn{display:block!important;order:2;font-size:14px!important;color:#fff!important;font-weight:800;font-family:"Tajawal",sans-serif!important;line-height:1.3}
 html.lm-ar body #v-home #homeV .pt-card .pt-c > span:not(.pt-arn){display:none!important}
-html.lm-ar body #v-home #homeV > .lm-top .lm-word b{display:none!important}
-html.lm-ar body #v-home #homeV > .lm-top .lm-word span{font-size:20px!important}
 ${r} .dday .ar{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;display:block!important;-webkit-line-clamp:unset!important;max-height:none!important;font-size:21px!important;line-height:1.85!important;color:#fff!important}
 ${r} .dday > p:not(.ar):not(.src){display:none!important}
 ${r} .dday h3{color:#F5CF7A!important;font-size:14px!important}
@@ -7102,6 +7100,6 @@ html.lm-ar .chev, html.lm-ar svg.chev{transform:scaleX(-1)}
 `,document.head.appendChild(j),window.lmSetKAr)try{lmSetKAr(!0)}catch{}document.readyState==="loading"?document.addEventListener("DOMContentLoaded",k):k(),setTimeout(()=>document.documentElement.classList.add("lm-ar-ready"),1500)})(),localize(),applyTheme(),applyPrefs(),renderHome(),renderGebet(),renderQuran(),renderQuiz(),renderKids(),renderNames(),document.querySelectorAll("[data-learn]").forEach(e=>e.setAttribute("aria-pressed",e.dataset.learn===learnSub)),document.querySelectorAll("[data-lang-set]").forEach(e=>e.setAttribute("aria-pressed",e.dataset.langSet===lang)),document.querySelectorAll(".lang button").forEach(e=>e.setAttribute("aria-pressed",e.dataset.lang===lang)),setTab("home"),lang==="en"&&translateTree(document.body);
 </script>
 <script>if("serviceWorker" in navigator&&location.protocol==="https:"){addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));}</script>
-<script>window.LM_BUILD="20261225125426";(function(){var P=null,T=null;function busy(){var v=document.querySelector(".view.active");if(document.getElementById("kx")||!v||v.id!=="v-home")return true;var vs=document.querySelectorAll("video,audio");for(var i=0;i<vs.length;i++)if(!vs[i].paused)return true;return !!document.querySelector(".sheet.open,.ch-sheet,[aria-modal=true]:not([hidden])")}function go(b){P=b;if(!busy()){try{sessionStorage.setItem("lm-upd",b)}catch(e){}location.reload();return}if(!T)T=setInterval(function(){if(P&&!busy()){clearInterval(T);try{sessionStorage.setItem("lm-upd",P)}catch(e){}location.reload()}},4000)}function chk(){fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(v){if(!v||!v.b||v.b===window.LM_BUILD)return;try{if(sessionStorage.getItem("lm-upd")===v.b)return}catch(e){}go(v.b)}).catch(function(){})}if(location.protocol==="https:"){addEventListener("load",function(){setTimeout(chk,1500)});document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})}})();</script>
+<script>window.LM_BUILD="20261225125646";(function(){var P=null,T=null;function busy(){var v=document.querySelector(".view.active");if(document.getElementById("kx")||!v||v.id!=="v-home")return true;var vs=document.querySelectorAll("video,audio");for(var i=0;i<vs.length;i++)if(!vs[i].paused)return true;return !!document.querySelector(".sheet.open,.ch-sheet,[aria-modal=true]:not([hidden])")}function go(b){P=b;if(!busy()){try{sessionStorage.setItem("lm-upd",b)}catch(e){}location.reload();return}if(!T)T=setInterval(function(){if(P&&!busy()){clearInterval(T);try{sessionStorage.setItem("lm-upd",P)}catch(e){}location.reload()}},4000)}function chk(){fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(v){if(!v||!v.b||v.b===window.LM_BUILD)return;try{if(sessionStorage.getItem("lm-upd")===v.b)return}catch(e){}go(v.b)}).catch(function(){})}if(location.protocol==="https:"){addEventListener("load",function(){setTimeout(chk,1500)});document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})}})();</script>
 </body>
 </html>
